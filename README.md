@@ -11,7 +11,7 @@
 - ** Human-in-the-Loop:**Escalates unmatched prices('FAILURE_HUMAN_HANDOVER') to FPO officers on the Live Monitor.
 - ** Input Guardrails & privacy:** Rejects invalid codes ('*2345#') , non-10-digit phone number and supports instant consent withdrawal('*432*0#').
 ## Teck stack
-- ** Frontend and 2G Simulator: **Next.js+Tailwind CSS ('frontend/app/page.tsx')
+- ** Frontend and 2G Simulator: **Next.js+Tailwind CSS (frontend/app/page.tsx)
 - ** Backend and Websocket Monitor: ** Python FastAPI ('main.py')
 - ** AI and tools: **FastMCP ('mcp_server.py') + local Ollama ('llama 3.2') + Mandi RAG
 - ** Database: ** Local SQLite ('vanigam.db')in prototype; PostgreSQL + 'pgvector' for district rollout
