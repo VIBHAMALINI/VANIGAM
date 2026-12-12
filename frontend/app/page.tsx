@@ -302,7 +302,7 @@ export default function VanigamDashboardPage() {
               </div>
             </div>
 
-            {/* Farmer SMS Inbox */}
+            
             <div className="rounded-xl bg-emerald-50 p-3 border border-emerald-200">
               <div className="mb-2 flex justify-between text-xs font-bold text-emerald-900">
                 <span>Farmer SMS Inbox</span>
