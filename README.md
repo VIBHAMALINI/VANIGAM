@@ -18,8 +18,8 @@
 
 ## HOW TO RUN LOCALLY
 # 1.Start Backend (Port 8000)
-'''python -m pip install fastapi uvicorn pydantic websockets mcp
-python -m uvicorn main:app --reload --port 8000'''
+python -m pip install fastapi uvicorn pydantic websockets mcp
+python -m uvicorn main:app --reload --port 8000
 
 # 2.Start Frontend(Port 3000)
 cd frontend
