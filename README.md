@@ -7,9 +7,9 @@
 - ** Two way USSD ('*432#'): ** Farmer('1.Sell product ') and ('2. Buy product') enter crop, quantity ,price ,location and phone number with zero internet.
 - ** Profitable- First SMS alert : ** Farmer receive ranked buyer offers (highest price first); buyer receive seller price comparisons ( lowest price first).
 - ** Resilience & Failure Handling:**
-   -**2G Drop Recovery:** Checkpoint interrupted sessions and prompts '1.Resume' on redial.
-   -**Human-in-the-Loop:**Escalates unmatched prices('FAILURE_HUMAN_HANDOVER') to FPO officers on the Live Monitor.
-   -**Input Guardrails & privacy:** Rejects invalid codes ('*2345#') , non-10-digit phone number and supports instant consent withdrawal('*432*0#').
+- ** 2G Drop Recovery:** Checkpoint interrupted sessions and prompts '1.Resume' on redial.
+- ** Human-in-the-Loop:**Escalates unmatched prices('FAILURE_HUMAN_HANDOVER') to FPO officers on the Live Monitor.
+- ** Input Guardrails & privacy:** Rejects invalid codes ('*2345#') , non-10-digit phone number and supports instant consent withdrawal('*432*0#').
 ## Teck stack
 - ** Frontend and 2G Simulator: **Next.js+Tailwind CSS ('frontend/app/page.tsx')
 - ** Backend and Websocket Monitor: ** Python FastAPI ('main.py')
