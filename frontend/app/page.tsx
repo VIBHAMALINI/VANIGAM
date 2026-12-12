@@ -204,7 +204,7 @@ export default function VanigamDashboardPage() {
   return (
     <main className="min-h-screen bg-slate-100 p-4 text-slate-900">
       <div className="mx-auto max-w-7xl space-y-4">
-        {/* Top Bar */}
+        
         <header className="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-white px-5 py-3 shadow-sm border border-slate-200">
           <div>
             <h1 className="text-lg font-bold text-slate-900">VANIGAM — AgriMarketplace & USSD Operations</h1>
