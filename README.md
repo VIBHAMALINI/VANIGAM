@@ -21,7 +21,7 @@
 python -m pip install fastapi uvicorn pydantic websockets mcp
 python -m uvicorn main:app --reload --port 8000
 
-#2.Start Frontend(Port 3000)
+# 2.Start Frontend(Port 3000)
 cd frontend
 npm install
 npm run dev
