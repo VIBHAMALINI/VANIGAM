@@ -1,6 +1,6 @@
 # VANIGAM (AgriMatch USSD) - Team NEXRISE
 **Code Relay 5.0 | IIT Bhubaneshwar - Web2 Track : AI for Bharat( Sub-Track 02: Rural Livelihood)**
-* NANDHA ENGINEERING COLLEGE - TEAM : VIBHAMALINI , V SURYA PRAKASH , JEEVAN*
+ NANDHA ENGINEERING COLLEGE - TEAM : VIBHAMALINI , V SURYA PRAKASH , JEEVAN
 ## OVERVIEW 
 ** VANIGAM** is an offline- first agricultural marketplace connecting 2G feature- phone farmer and buyers via **'*432#' USSD and SMS**, backed by real-time FPO Web operations dashboard.
 ## KEY FEATURES
